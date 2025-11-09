@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="darkBackground">#1A0F3D</color>
+    <color name="purpleCardBackground">#3E2D85</color>
+    <color name="lightGreyText">#D3D3D3</color>
+    <color name="gradientStart">#6B3CBA</color>
+    <color name="gradientEnd">#9B6CFF</color>
+</resources>
